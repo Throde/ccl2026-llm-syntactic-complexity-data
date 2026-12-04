@@ -1,0 +1,46 @@
+﻿Condition,Analysis,Detail,Value,Note
+English,regression,intercept,2.7054,se=0.0119 p=0
+English,regression,model_Qwen,0.2774,se=0.0187 p=9.26e-43
+English,regression,MSL_centred,0.0283,se=0.0064 p=1.21e-05
+English,regression,model_Qwen_x_MSL,0.0294,se=0.0103 p=0.00454
+English,regression,R2_full,0.2908,
+English,overlap,MSL_overlap_low,8.25,
+English,overlap,MSL_overlap_high,17.41,
+English,MSL_bins,11-12,DS 2.711 (n=4) vs QW 2.854 (n=51),DS-QW -0.143 p=0.1
+English,MSL_bins,12-13,DS 2.628 (n=27) vs QW 2.890 (n=91),DS-QW -0.262 p=8.8e-09
+English,MSL_bins,13-14,DS 2.713 (n=59) vs QW 2.943 (n=61),DS-QW -0.230 p=1.9e-08
+English,MSL_bins,14-15,DS 2.725 (n=86) vs QW 3.064 (n=50),DS-QW -0.339 p=3.3e-12
+English,MSL_bins,15-16,DS 2.766 (n=74) vs QW 3.079 (n=13),DS-QW -0.313 p=4.8e-05
+English,MSL_bins,bins_with_significantly_higher_Qwen_MDD,4/5,
+English,matched,n_matched_items,157,
+English,matched,mean_MSL_deepseek,13.761,
+English,matched,mean_MSL_qwen,13.762,
+English,matched,MSL_balance_p,0.855,
+English,matched,mean_MDD_deepseek,2.703,
+English,matched,mean_MDD_qwen,2.986,
+English,matched,rrb,-0.8616,large
+English,matched,wilcoxon_p,7.62e-21,
+English,ratio,MDD_over_MSL_deepseek,0.1887,
+English,ratio,MDD_over_MSL_qwen,0.2317,
+Chinese,regression,intercept,3.3091,se=0.0236 p=0
+Chinese,regression,model_Qwen,0.1341,se=0.0263 p=4.62e-07
+Chinese,regression,MSL_centred,0.0766,se=0.0099 p=4.09e-14
+Chinese,regression,model_Qwen_x_MSL,-0.0217,se=0.0108 p=0.0454
+Chinese,regression,R2_full,0.6529,
+Chinese,overlap,MSL_overlap_low,13.19,
+Chinese,overlap,MSL_overlap_high,19.61,
+Chinese,MSL_bins,15-16,DS 3.163 (n=99) vs QW 3.238 (n=15),DS-QW -0.075 p=0.099
+Chinese,MSL_bins,16-17,DS 3.299 (n=44) vs QW 3.396 (n=20),DS-QW -0.097 p=0.0066
+Chinese,MSL_bins,17-18,DS 3.305 (n=19) vs QW 3.469 (n=53),DS-QW -0.164 p=9.2e-05
+Chinese,MSL_bins,18-19,DS 3.370 (n=6) vs QW 3.546 (n=64),DS-QW -0.176 p=0.014
+Chinese,MSL_bins,bins_with_significantly_higher_Qwen_MDD,3/4,
+Chinese,matched,n_matched_items,65,
+Chinese,matched,mean_MSL_deepseek,16.695,
+Chinese,matched,mean_MSL_qwen,16.698,
+Chinese,matched,MSL_balance_p,0.516,
+Chinese,matched,mean_MDD_deepseek,3.264,
+Chinese,matched,mean_MDD_qwen,3.383,
+Chinese,matched,rrb,-0.5907,large
+Chinese,matched,wilcoxon_p,3.47e-05,
+Chinese,ratio,MDD_over_MSL_deepseek,0.2082,
+Chinese,ratio,MDD_over_MSL_qwen,0.1870,
