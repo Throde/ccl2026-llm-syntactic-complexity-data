@@ -1,6 +1,6 @@
 # Syntactic Complexity Profiles of Large Language Model Reasoning Texts
 
-Data and figure files for Xinghan Xu and Daohuan Liu, *Syntactic Complexity Profiles of Large Language Model Reasoning Texts: A Dependency-Based Comparison of DeepSeek and Qwen*, submitted to *Data Intelligence* (DI-2026-0748.R1).
+Data, figures, and reproduction scripts for Xinghan Xu and Daohuan Liu, *Syntactic Complexity Profiles of Large Language Model Reasoning Texts: A Dependency-Based Comparison of DeepSeek and Qwen*, submitted to *Data Intelligence* (DI-2026-0748.R1).
 
 ## Study sample
 
@@ -38,7 +38,25 @@ The [sampled item IDs](tables/sample_items.csv) identify each study item in its 
 | [tables/appendix_b_sentence_length_controls.csv](tables/appendix_b_sentence_length_controls.csv) | Archived results for the MDD regression and length matching, with additional descriptive diagnostics. |
 | [tables/appendix_a_segmentation_sensitivity.csv](tables/appendix_a_segmentation_sensitivity.csv) | Sensitivity of the item-level syntax comparisons to the alternative sentence segmentation rule. |
 | [figures/](figures/) | Figures 1–4 in manuscript order. The pipeline diagram is provided as PNG and the three results figures as PNG and PDF. |
+| [scripts/](scripts/) | Python scripts for the main statistical analyses and Figures 2–4, with pinned dependencies. |
 | [SHA256SUMS](SHA256SUMS) | SHA-256 checksums for the release files. |
+
+## Reproduce the main analyses
+
+Run these commands from the repository root in a Python 3.11 or 3.12 environment.
+
+```sh
+python -m pip install -r scripts/requirements.txt
+python scripts/reproduce_analysis.py
+python scripts/plot_figures.py
+```
+
+The scripts write to `reproduced/tables/` and `reproduced/figures/` by default. Both accept `--output` to set the output directory.
+
+- [`reproduce_analysis.py`](scripts/reproduce_analysis.py) recalculates corpus counts, item means, the 22 paired Wilcoxon tests and rank-biserial effect sizes, the radar coordinates, the Appendix B regression with HC1 standard errors, and the 88 Figure 4 correlations. The Figure 4 Benjamini–Hochberg adjustment uses a family of eleven metrics for each condition, model and outcome.
+- [`plot_figures.py`](scripts/plot_figures.py) adapts the study's plotting scripts to the public CSV files. Times New Roman is used when available. Font and renderer differences can change the output by a few pixels.
+
+The reproduction starts from the released screening decisions and QuanSyn syntax metrics. Table 3's bootstrap intervals are copied from the archived results and labeled as such. Appendix A's alternative segmentation and Appendix B's matched-subsample estimates are supplied as archived tables.
 
 ## Field definitions
 
